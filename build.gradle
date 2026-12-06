@@ -6,8 +6,8 @@ buildscript {
 
     ext.version_kotlin = '2.4.21'
     ext.version_desugar = '2.1.5'
-    ext.version_lifecycle = '2.11.0'
-    ext.version_core = '1.17.0'
+    ext.version_lifecycle = '2.11.1'
+    ext.version_core = '1.19.1'
     ext.version_appcompat = '1.8.0'
 
     ext.version_junit = '4.13.2'
@@ -22,7 +22,7 @@ buildscript {
     }
 
     dependencies {
-        classpath 'com.android.tools.build:gradle:8.13.0'
+        classpath 'com.android.tools.build:gradle:9.5.3'
         classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$version_kotlin"
     }
 }
