@@ -8,7 +8,6 @@ android {
 
     defaultConfig {
         minSdk 22
-        targetSdk 37
         versionCode version_code
         versionName version_name
 
