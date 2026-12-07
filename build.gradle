@@ -4,7 +4,7 @@ buildscript {
     ext.version_code = 1001004
     ext.version_name = '1.1.4'
 
-    ext.version_kotlin = '2.4.21'
+    ext.version_kotlin = '2.5.0'
     ext.version_desugar = '2.1.5'
     ext.version_lifecycle = '2.11.1'
     ext.version_core = '1.19.1'
